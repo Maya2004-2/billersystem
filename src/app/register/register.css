@@ -1,0 +1,272 @@
+
+  /* Reset بسيط */
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7f8;
+    margin: 0;
+    padding: 0;
+  }
+
+  .register-container {
+    max-width: 450px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  }
+
+  h2 {
+    margin-bottom: 25px;
+    color: #222;
+    font-weight: 700;
+    font-size: 1.8rem;
+    text-align: center;
+    letter-spacing: 0.02em;
+  }
+
+  form.form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    color: #444;
+    font-weight: 600;
+  }
+
+  input, select {
+    margin-top: 8px;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1.8px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  input:focus, select:focus {
+    border-color: #0066ff;
+    box-shadow: 0 0 8px rgba(0, 102, 255, 0.3);
+    outline: none;
+  }
+
+  /* الأخطاء */
+  .invalid {
+    border-color: #e74c3c !important;
+  }
+
+  .error {
+    color: #e74c3c;
+    font-size: 0.85rem;
+    margin-top: 6px;
+  }
+
+  /* زر التسجيل */
+  button[type="submit"] {
+    background: #0066ff;
+    color: white;
+    font-weight: 700;
+    padding: 14px 0;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(0, 102, 255, 0.3);
+  }
+
+  button[type="submit"]:hover:not(:disabled) {
+    background-color: #0051cc;
+  }
+
+  button[type="submit"]:disabled {
+    background-color: #a2bff7;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+
+  /* رسالة النجاح أو الخطأ */
+  .message {
+    margin-top: 25px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-align: center;
+    user-select: none;
+  }
+
+  .error-message {
+    color: #e74c3c;
+  }
+
+  .success-message {
+    color: #27ae60;
+  }
+  /* Reset and base styles */
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7f8;
+    margin: 0;
+    padding: 0;
+  }
+
+  .register-container {
+    max-width: 450px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  }
+
+  h2 {
+    margin-bottom: 25px;
+    color: #222;
+    font-weight: 700;
+    font-size: 1.8rem;
+    text-align: center;
+    letter-spacing: 0.02em;
+  }
+
+  form.form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    color: #444;
+    font-weight: 600;
+  }
+
+  input, select {
+    margin-top: 8px;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1.8px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  input:focus, select:focus {
+    border-color: #0066ff;
+    box-shadow: 0 0 8px rgba(0, 102, 255, 0.3);
+    outline: none;
+  }
+
+  /* inline flex for phone input group */
+  .phone-group {
+    display: flex;
+    gap: 10px;
+  }
+
+  .phone-group select {
+    width: 120px;
+    flex-shrink: 0;
+  }
+
+  .phone-group input {
+    flex-grow: 1;
+  }
+
+  /* Errors */
+  .invalid {
+    border-color: #e74c3c !important;
+  }
+
+  .error {
+    color: #e74c3c;
+    font-size: 0.85rem;
+    margin-top: 6px;
+  }
+
+  button[type="submit"] {
+    background: #0066ff;
+    color: white;
+    font-weight: 700;
+    padding: 14px 0;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(0, 102, 255, 0.3);
+  }
+
+  button[type="submit"]:hover:not(:disabled) {
+    background-color: #0051cc;
+  }
+
+  button[type="submit"]:disabled {
+    background-color: #a2bff7;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+
+  /* Message */
+  .message {
+    margin-top: 25px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-align: center;
+    user-select: none;
+  }
+
+  .error-message {
+    color: #e74c3c;
+  }
+
+  .success-message {
+    color: #27ae60;
+  }
+
+  option.flag-option::before {
+    content: attr(data-flag) " ";
+  }
+
+  .country-code-select {
+  padding-left: 40px; 
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  background-size: 24px 16px;
+}
+
+/* للاعلام*/
+.country-code-select[data-code="+1"] {
+  background-image: url('https://flagcdn.com/us.svg');
+}
+.country-code-select[data-code="+44"] {
+  background-image: url('https://flagcdn.com/gb.svg');
+}
+.country-code-select[data-code="+20"] {
+  background-image: url('https://flagcdn.com/eg.svg');
+}
+.country-code-select[data-code="+966"] {
+  background-image: url('https://flagcdn.com/sa.svg');
+}
+.country-code-select[data-code="+971"] {
+  background-image: url('https://flagcdn.com/ae.svg');
+}
+.country-code-select[data-code="+970"] {
+  background-image: url('https://flagcdn.com/ps.svg');
+}
+.country-code-select[data-code="+962"] {
+  background-image: url('https://flagcdn.com/jo.svg');
+}
+

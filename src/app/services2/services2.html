@@ -1,0 +1,17 @@
+<div class="services-container">
+  <h2>Available Services</h2>
+
+  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+
+  <div *ngIf="services.length > 0; else noServices" class="services-list">
+    <div *ngFor="let service of services; let i = index" class="service-card" [style.--index]="i">
+<h3>{{ service.service_name | translate }}</h3>
+<p>{{ service.description | translate }}</p>
+
+    </div>
+  </div>
+
+  <ng-template #noServices>
+    <p class="no-services">No services found.</p>
+  </ng-template>
+</div>

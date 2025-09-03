@@ -1,0 +1,24 @@
+<div class="container">
+  <h2>📋 Billers List</h2>
+
+  <ul>
+    <li *ngFor="let biller of billers"
+        (click)="onBillerClick(biller.id)"
+        style="cursor: pointer; padding: 8px; border-bottom: 1px solid #ccc;">
+      👉 {{ biller.billerName }}
+      <br />
+      <small>Type: {{ biller.type }} | Country: {{ biller.country }}</small>
+    </li>
+  </ul>
+
+  <div *ngIf="selectedServices.length > 0">
+    <h3 style="margin-top: 20px;">🛠 Services for selected biller</h3>
+    <ul>
+      <li *ngFor="let service of selectedServices" style="padding: 6px 0;">
+        🔹 {{ service.serviceName }}
+        <br />
+        <small>{{ service.description || 'No description available.' }}</small>
+      </li>
+    </ul>
+  </div>
+</div>

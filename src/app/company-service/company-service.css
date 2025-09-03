@@ -1,0 +1,165 @@
+@import "https://unpkg.com/aos@2.3.1/dist/aos.css";
+
+.services-container {
+  font-family: 'Poppins', sans-serif;
+  padding: 60px 20px;
+  background: #f7f9fc;
+  color: #333;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #00b86b;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 25px;
+}
+
+.hero button {
+  padding: 12px 28px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #00b86b;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.hero button:hover {
+  background: #019959;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.service-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+}
+
+.service-card img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.trusted-by {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.logo-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+.logo-row img {
+  height: 60px;               /* توحيد الارتفاع لجميع الشعارات */
+  width: auto;                /* يحافظ على النسبة الأصلية للعرض */
+  max-width: 200px;           /* يمنع التمدد الكبير */
+  object-fit: contain;
+  opacity: 0.85;              /* مظهر ناعم */
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+.logo-row img:hover {
+  transform: scale(1.05);     /* تكبير خفيف عند المرور */
+  opacity: 1;                 /* وضوح كامل عند المرور */
+}
+
+
+.features {
+  background: white;
+  padding: 50px 30px;
+  border-radius: 12px;
+  margin-bottom: 60px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.features h2 {
+  text-align: center;
+  color: #00b86b;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.feature-card {
+  flex: 1 1 280px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.feature-card img {
+  width: 50px;
+  margin-bottom: 15px;
+}
+
+.cta {
+  background: #00b86b;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+}
+
+.cta h2 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.cta p {
+  margin-bottom: 20px;
+}
+
+.cta button {
+  background: white;
+  color: #00b86b;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cta button:hover {
+  background: #f2f2f2;
+}

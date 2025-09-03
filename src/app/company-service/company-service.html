@@ -1,0 +1,46 @@
+<div class="services-container">
+
+  <!-- Hero -->
+  <section class="hero" data-aos="fade-down">
+    <h1>{{ 'HERO.TITLE' | translate }}</h1>
+    <p>{{ 'HERO.DESCRIPTION' | translate }}</p>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="services-grid">
+    <div class="service-card" *ngFor="let service of services; let i = index"
+         [attr.data-aos-delay]="i * 150" data-aos="fade-up">
+      <img [src]="service.icon" alt="icon" />
+      <h3>{{ service.title | translate }}</h3>
+      <p>{{ service.description | translate }}</p>
+    </div>
+  </section>
+
+  <!-- Trusted By -->
+  <section class="trusted-by" data-aos="zoom-in">
+    <h2>{{ 'TRUSTED_BY.TITLE' | translate }}</h2>
+    <div class="logo-row">
+      <img *ngFor="let logo of trustedBy" [src]="logo" alt="logo" />
+    </div>
+  </section>
+
+  <!-- Feature Highlights -->
+  <section class="features" data-aos="fade-left">
+    <h2>{{ 'FEATURES.TITLE' | translate }}</h2>
+    <div class="features-grid">
+      <div class="feature-card" *ngFor="let feature of features">
+        <img [src]="feature.icon" alt="icon" />
+        <h4>{{ feature.title | translate }}</h4>
+        <p>{{ feature.description | translate }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" data-aos="fade-up">
+    <h2>{{ 'CTA.TITLE' | translate }}</h2>
+    <p>{{ 'CTA.DESCRIPTION' | translate }}</p>
+    <button routerLink="/register">{{ 'CTA.BUTTON_TEXT' | translate }}</button>
+  </section>
+
+</div>

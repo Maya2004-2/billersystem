@@ -1,0 +1,326 @@
+.page-container {
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #1e3a8a;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1.2rem;
+  margin-top: 3rem;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  color: #cbd5e1;
+}
+
+.bill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bill-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.3s ease;
+}
+
+.bill-card:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+.bill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.8rem;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.bill-ref {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.bill-date {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.status-tag {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  align-self: flex-start;
+  white-space: nowrap;
+}
+
+.status-tag.unpaid {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-tag.paid {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status-tag.overdue {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.bill-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.icon {
+  font-size: 1.1rem;
+  color: #3b82f6;
+}
+
+.large-icon {
+  font-size: 1.5rem;
+  color: #2563eb;
+}
+
+.line label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 0.2rem;
+  display: block;
+}
+
+.line p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.amount {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1d4ed8;
+}
+
+.highlight-amount {
+  background: #f0f4ff;
+  border-left: 5px solid #3b82f6;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+}
+
+.pay-btn {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #ffffff;
+  padding: 0.7rem 2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+  transition: all 0.3s ease;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.pay-btn:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e3a8a);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 24px rgba(30, 64, 175, 0.5);
+}
+
+@media (max-width: 600px) {
+  .bill-card {
+    padding: 1rem;
+  }
+
+  .bill-info .line {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pay-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.pay-btn {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(to right, #4f46e5, #3b82f6);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pay-btn:hover {
+  background: linear-gradient(to right, #4338ca, #2563eb);
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.4);
+}
+
+/* Search bar container */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Input field */
+.search-bar input[type="text"] {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #3b82f6;
+  border-radius: 50px;
+  outline-offset: 2px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: inset 0 2px 6px rgba(59, 130, 246, 0.15);
+}
+
+.search-bar input[type="text"]:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 8px #2563eb;
+}
+
+/* Search button */
+.search-bar button {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  border: none;
+  border-radius: 50px;
+  color: white;
+  padding: 0 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.search-bar button:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: scale(1.05);
+}
+
+/* Search Result Card */
+.searched-bill {
+  background-color: #f3f4f6;
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border-left: 6px solid #2563eb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.searched-bill h3 {
+  color: #1e40af;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  font-size: 1.6rem;
+  text-align: center;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.searched-bill p {
+  font-size: 1.1rem;
+  margin: 0.35rem 0;
+  color: #374151;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 0.3rem;
+}
+
+.searched-bill p strong {
+  color: #2563eb;
+  text-transform: uppercase;
+}
+
+/* Error message style */
+.error-msg {
+  max-width: 600px;
+  margin: 1rem auto 2rem;
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(153, 27, 27, 0.3);
+  font-size: 1.1rem;
+}
+
+.clear-search-btn {
+
+
+  margin-top: 1rem;
+  background: linear-gradient(to right, #ef4444, #b91c1c); 
+  box-shadow: 0 4px 10px rgba(185, 28, 28, 0.4);
+  transition: all 0.3s ease;
+}
+
+.clear-search-btn:hover {
+  background: linear-gradient(to right, #991b1b, #7f1d1d);
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(185, 28, 28, 0.6);
+}
+
+

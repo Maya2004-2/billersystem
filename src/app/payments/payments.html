@@ -1,0 +1,23 @@
+<div class="payment-container">
+  <h2>Pay Your Bill</h2>
+  <p><strong>Reference:</strong> {{ accountReference }}</p>
+
+  <form (ngSubmit)="submitPayment()">
+    <label>Card Number:</label>
+    <input type="text" [(ngModel)]="cardNumber" name="cardNumber" required />
+
+    <label>Expiry (MM/YY):</label>
+    <input type="text" [(ngModel)]="cardExpiry" name="cardExpiry" required />
+
+    <label>CVV:</label>
+    <input type="text" [(ngModel)]="cvv" name="cvv" required />
+
+    <button type="submit" [disabled]="isLoading">
+      {{ isLoading ? 'Processing...' : 'Pay Now' }}
+    </button>
+  </form>
+
+  <p *ngIf="message" [style.color]="isSuccess ? 'green' : 'red'">
+    {{ message }}
+  </p>
+</div>

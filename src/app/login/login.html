@@ -1,0 +1,73 @@
+<div class="app">
+
+  <div class="background"></div>
+
+  <div class="card" [class.animate]="loading">
+
+    <!-- نموذج تسجيل الدخول -->
+    <form *ngIf="step === 1" #loginForm="ngForm" (ngSubmit)="onLogin(loginForm)" novalidate class="form">
+      <div class="avatar-container">
+        <img src="https://cdn-icons-png.flaticon.com/128/5726/5726778.png" alt="avatar" />
+      </div>
+      <h2>{{ 'LOGIN.WELCOME_BACK' | translate }}</h2>
+
+      <input
+        type="email"
+        name="email"
+        dir="ltr"
+        placeholder="{{ 'LOGIN.EMAIL' | translate }}"
+        required
+        [(ngModel)]="credentials.email"
+        [disabled]="loading"
+      />
+
+      <input
+        type="password"
+        name="password"
+        dir="ltr"
+        placeholder="{{ 'LOGIN.PASSWORD' | translate }}"
+        required
+        [(ngModel)]="credentials.password"
+        [disabled]="loading"
+      />
+
+      <p class="light"><a href="#">{{ 'LOGIN.FORGOT_PASSWORD' | translate }}</a></p>
+
+      <button type="submit" [disabled]="loading || loginForm.invalid">
+        {{ loading ? ('LOGIN.VERIFYING' | translate) : ('LOGIN.LOG_IN' | translate) }}
+      </button>
+
+      <p class="switch">
+        {{ 'LOGIN.NO_ACCOUNT' | translate }}
+        <a routerLink="/register">{{ 'LOGIN.SIGN_UP' | translate }}</a>
+      </p>
+    </form>
+
+    <!-- نموذج OTP -->
+    <form *ngIf="step === 2" (ngSubmit)="onVerifyOtp()" class="form otp-form">
+      <div class="avatar-container">
+        <img src="https://cdn-icons-png.flaticon.com/128/5726/5726778.png" alt="avatar" />
+      </div>
+      <h2>{{ 'OTP.ENTER_CODE' | translate }}</h2>
+
+<div class="otp-container" dir="ltr">
+  <input type="text" name="otp0" maxlength="1" [(ngModel)]="otp[0]" (input)="autoFocus(0, $event)" #otp0>
+  <input type="text" name="otp1" maxlength="1" [(ngModel)]="otp[1]" (input)="autoFocus(1, $event)" #otp1>
+  <input type="text" name="otp2" maxlength="1" [(ngModel)]="otp[2]" (input)="autoFocus(2, $event)" #otp2>
+  <input type="text" name="otp3" maxlength="1" [(ngModel)]="otp[3]" (input)="autoFocus(3, $event)" #otp3>
+</div>
+
+
+      <button type="submit" [disabled]="loading || otp.join('').trim().length < 4">
+        {{ loading ? ('OTP.VERIFYING' | translate) : ('OTP.VERIFY' | translate) }}
+      </button>
+
+      <p class="switch back-link">
+        <a (click)="step = 1">← {{ 'OTP.BACK_TO_LOGIN' | translate }}</a>
+      </p>
+    </form>
+
+    <div class="message" *ngIf="message">{{ message }}</div>
+
+  </div>
+</div>

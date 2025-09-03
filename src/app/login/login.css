@@ -1,0 +1,225 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  user-select: none;
+  
+}
+
+body, html, .app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 500000px;
+}
+
+.background {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+  filter: blur(50px);
+  transform: scale(1.1);
+  z-index: -1;
+  animation: backgroundPulse 10s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundPulse {
+  0% { filter: blur(45px) brightness(1); }
+  100% { filter: blur(35px) brightness(1.1); }
+}
+
+/* البطاقة */
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 2.5rem 3rem;
+  width: 360px;
+  color: #374151;
+  text-align: center;
+  box-shadow:
+    0 12px 24px rgba(0, 0, 0, 0.08),
+    inset 0 0 10px rgba(255, 255, 255, 0.2);
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease;
+}
+
+.card.animate {
+  animation: cardShake 0.4s ease forwards;
+}
+
+@keyframes cardShake {
+  0%, 100% { transform: rotateY(0deg); }
+  20%, 60% { transform: rotateY(10deg); }
+  40%, 80% { transform: rotateY(-10deg); }
+}
+
+/* الصورة */
+.avatar-container {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #a5b4fc, #c7d2fe);
+  box-shadow: 0 0 15px rgba(147, 197, 253, 0.6);
+  overflow: hidden;
+  animation: avatarFloat 5s ease-in-out infinite;
+}
+
+.avatar-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* أنيميشن بسيط */
+@keyframes avatarFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* العنوان */
+h2 {
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  color: #4f46e5;
+  text-shadow: 0 1px 3px rgba(79, 70, 229, 0.2);
+}
+
+/* الحقول */
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  border: none;
+  background: #f9fafb;
+  color: #374151;
+  font-size: 1rem;
+  box-shadow: inset 2px 2px 6px rgba(0,0,0,0.04),
+              inset -2px -2px 6px rgba(255,255,255,0.8);
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  background: #e0f2fe;
+  box-shadow: 0 0 6px rgba(147, 197, 253, 0.5);
+  outline: none;
+}
+
+/* الأزرار */
+button {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 15px;
+  border: none;
+  background: #60a5fa;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(96, 165, 250, 0.4);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #3b82f6;
+  box-shadow: 0 8px 18px rgba(59, 130, 246, 0.5);
+}
+
+button:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+/* روابط */
+a {
+  color: #4f46e5;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #6366f1;
+}
+
+/* فقرات */
+.light {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+  text-align: right;
+}
+
+.switch {
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  color: #4b5563;
+}
+
+/* الرسائل */
+.message {
+  margin-top: 1.5rem;
+  padding: 0.75rem;
+  background: rgba(96, 165, 250, 0.1);
+  border-radius: 10px;
+  color: #3b82f6;
+  font-weight: 500;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(96, 165, 250, 0.2);
+}
+
+/* النموذج */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* منع الأسهم في أرقام */
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.otp-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.otp-container input {
+    direction: ltr;
+  unicode-bidi: plaintext; 
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  border: none;
+  background: #f3f4f6;
+  box-shadow: inset 2px 2px 5px #e5e7eb, inset -2px -2px 5px #ffffff;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+/* تأكيد الاتجاه من اليسار إلى اليمين للحقول الحساسة */
+input[type="email"],
+input[type="password"],
+.otp-container {
+  direction: ltr !important;
+}
+
+.otp-container input {
+  direction: ltr !important;
+  unicode-bidi: plaintext;
+  /* باقي ستايلاتك */
+}

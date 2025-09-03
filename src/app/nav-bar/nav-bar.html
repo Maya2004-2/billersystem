@@ -1,0 +1,52 @@
+<header class="header container">
+  <div class="logo-container" routerLink="/home">
+    <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" fill="none">
+      <circle cx="50" cy="50" r="48" />
+      <path d="M30 55 L45 70" stroke-linecap="round" />
+      <path d="M45 70 L70 35" stroke-linecap="round" />
+    </svg>
+    <div class="logo">BillPay</div>
+  </div>
+
+  <nav class="nav">
+    <a routerLink="/home" routerLinkActive="active" class="nav-link">{{ 'HOME_SIMPLE' | translate }}</a>
+    <a routerLink="/service" routerLinkActive="active" class="nav-link">{{ 'SERVICES2' | translate }}</a>
+
+    <a *ngIf="!isAuthenticated" routerLink="/login" class="btn btn-login">{{ 'LOGIN1' | translate }}</a>
+    <a *ngIf="isAuthenticated" (click)="logout()" class="btn btn-logout">{{ 'LOGOUT' | translate }}</a>
+    <a *ngIf="!isAuthenticated" routerLink="/register" class="btn btn-signup">{{ 'SIGN_UP' | translate }}</a>
+
+    <!-- أزرار تغيير اللغة -->
+<div class="language-toggle">
+  <button
+    [class.active]="selectedLang === 'en'"
+    (click)="switchLanguage('en')"
+    aria-label="Switch to English"
+  >
+    English
+  </button>
+  <button
+    [class.active]="selectedLang === 'ar'"
+    (click)="switchLanguage('ar')"
+    aria-label="التبديل إلى العربية"
+  >
+    عربي
+  </button>
+</div>
+
+
+    <button *ngIf="isAuthenticated" class="drawer-toggle" (click)="toggleDrawer()">☰</button>
+  </nav>
+</header>
+
+<div class="drawer" [class.open]="drawerOpen">
+  <button class="close-btn" (click)="toggleDrawer()">×</button>
+  <h3>{{ 'MENU' | translate }}</h3>
+  <ul>
+    <li><a routerLink="/biller">{{ 'BILLER' | translate }}</a></li>
+    <li><a routerLink="/bill">{{ 'BILLS1' | translate }}</a></li>
+    <li><a routerLink="/services">{{ 'SERVICES2' | translate }}</a></li>
+    <li><a routerLink="/paymentsList">{{ 'PAYMENT_HISTORY1' | translate }}</a></li>
+    <li><a routerLink="/account">{{ 'ACCOUNT2' | translate }}</a></li>
+  </ul>
+</div>

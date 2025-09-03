@@ -1,0 +1,213 @@
+{
+  "HOME": {
+    "GET_STARTED": "Get Started",
+    "SERVICES_TITLE": "Our Services",
+    "WHY_US_TITLE": "Why Choose Us?",
+    "WHY_US": {
+      "EASY_UI": "Easy and modern user interface",
+      "SECURE_PAYMENTS": "Secure and diverse payment methods",
+      "SUPPORT": "24/7 customer support",
+      "DETAILED_RECORDS": "Detailed payment records"
+    },
+    "FOOTER_RIGHTS": "All rights reserved.",
+    "FOOTER_CREDITS": "By Mayar Al-Zaro & Shahd Mosleh.",
+    "SLIDES": {
+      "TITLE1": "Pay your bills easily and securely",
+      "SUBTITLE1": "A unique payment experience covering electricity, water, university fees, and more.",
+      "TITLE2": "Fast & Reliable Payments",
+      "SUBTITLE2": "Enjoy seamless transactions with multiple payment methods.",
+      "TITLE3": "Track Your History",
+      "SUBTITLE3": "Get detailed records and manage all your bills in one place."
+    },
+    "SERVICES": {
+      "ELECTRICITY": {
+        "TITLE": "Electricity",
+        "DESCRIPTION": "Pay your electricity bills quickly and easily."
+      },
+      "WATER": {
+        "TITLE": "Water",
+        "DESCRIPTION": "Secure and hassle-free water bill payments."
+      },
+      "UNIVERSITY": {
+        "TITLE": "University",
+        "DESCRIPTION": "Pay your university fees simply through our platform."
+      }
+    }
+  },
+  "HOME_SIMPLE": "Home",
+  "SERVICES2": "Services",
+  "LOGIN1": "Login",
+  "LOGOUT": "Logout",
+  "SIGN_UP": "Sign Up",
+  "MENU": "Menu",
+  "BILLER": "Biller",
+  "BILLS1": "Bills",
+  "PAYMENT_HISTORY1": "Payment History",
+  "ACCOUNT2": "Account",
+
+
+  "LOGIN": {
+    "WELCOME_BACK": "Welcome back!",
+    "EMAIL": "Email address",
+    "PASSWORD": "Password",
+    "FORGOT_PASSWORD": "Forgot password?",
+    "LOG_IN": "Log In",
+    "VERIFYING": "Verifying...",
+    "NO_ACCOUNT": "Don’t have an account?",
+    "SIGN_UP": "Sign up",
+    "OTP_SENT": "✅ A verification code has been sent to your email.",
+    "ERROR_INCORRECT": "❌ Incorrect email or password.",
+    "ERROR_NOT_FOUND": "❌ Email address not found.",
+    "ERROR_FAILED": "❌ Login failed"
+  },
+  "OTP": {
+    "ENTER_CODE": "Enter the OTP code",
+    "VERIFY": "Verify",
+    "VERIFYING": "Verifying...",
+    "BACK_TO_LOGIN": "Back to login",
+    "SUCCESS_REDIRECT": "✅ Verified successfully, redirecting...",
+    "ERROR_INCOMPLETE": "❌ Please enter the full verification code.",
+    "ERROR_INVALID": "❌ Invalid or expired verification code.",
+    "ERROR_UNAUTHORIZED": "❌ Unauthorized access. Please login again.",
+    "ERROR_FAILED": "❌ Verification failed"
+  }
+,
+
+  "HERO": {
+    "TITLE": "Smart Financial Services",
+    "DESCRIPTION": "One platform to pay bills, transfer money, and manage your finances — faster, safer, smarter."
+  },
+  "SERVICES": {
+    "PAY_ANY_BILL": "Pay Any Bill",
+    "PAY_ANY_BILL_DESC": "Electricity, water, internet, mobile — all in one platform.",
+    "FAST_TRANSFERS": "Fast Transfers",
+    "FAST_TRANSFERS_DESC": "Send & receive money instantly, locally and internationally.",
+    "INSTANT_ALERTS": "Instant Alerts",
+    "INSTANT_ALERTS_DESC": "Get notified immediately after every transaction.",
+    "SMART_REPORTING": "Smart Reporting",
+    "SMART_REPORTING_DESC": "Real-time insights and exportable reports for full control."
+  },
+  "TRUSTED_BY": {
+    "TITLE": "Trusted by Industry Leaders"
+  },
+  "FEATURES": {
+    "TITLE": "What Makes Us Different?",
+    "BANK_SECURITY": "Bank-Level Security",
+    "BANK_SECURITY_DESC": "Advanced encryption & fraud detection systems.",
+    "LIGHTNING_FAST": "Lightning-Fast",
+    "LIGHTNING_FAST_DESC": "Average transaction time: <2 seconds.",
+    "FULLY_CUSTOMIZABLE": "Fully Customizable",
+    "FULLY_CUSTOMIZABLE_DESC": "Tailored dashboard and notifications just for you."
+  },
+  "CTA": {
+    "TITLE": "Start Today — It’s Free",
+    "DESCRIPTION": "Create your account in less than a minute and take control of your financial future.",
+    "BUTTON_TEXT": "Create Account"
+  },
+    "ACCOUNT": {
+    "BRAND": "YourBrand",
+    "WELCOME": "Welcome",
+    "GUEST": "Guest",
+    "MANAGE_BILLS": "Manage Bills",
+    "PAYMENTS": "Payments",
+    "SETTINGS": "Settings",
+    "LOGOUT": "Log Out",
+    "HELLO": "Hello",
+    "DASHBOARD_SUBTITLE": "Welcome to your dashboard. Manage your finances with ease and confidence.",
+    "VIEW_PAY_BILLS": "View & Pay Bills",
+    "PAYMENT_HISTORY": "Payment History",
+    "ACCOUNT_SETTINGS": "Account Settings"
+  }
+,
+  "BILLS": {
+    "TITLE": "My Bills",
+    "NO_BILLS": "No bills found.",
+    "SEARCH_PLACEHOLDER": "Enter bill reference...",
+    "SEARCH_BUTTON": "Search",
+    "CLEAR_SEARCH": "Clear Search",
+    "SEARCH_RESULT": "Search Result:",
+    "REF": "Ref",
+    "BILLER": "Biller",
+    "SERVICE": "Service",
+    "AMOUNT": "Amount",
+    "STATUS": "Status",
+    "DUE_DATE": "Due Date",
+    "PAY_NOW": "Pay Now",
+    "TOTAL_AMOUNT": "Total Amount",
+    "STATUS_VALUES": {
+      "UNPAID": "Unpaid",
+      "PAID": "Paid",
+      "OVERDUE": "Overdue"
+    }
+    
+  },
+  
+    "DYNAMIC": {
+      "WATER_BILL": {
+        "TITLE": "Water Bill Payment",
+        "DESCRIPTION": "Service for paying water bills"
+      },
+      "QUANTUM_DATA": {
+        "TITLE": "Quantum Data Subscription",
+        "DESCRIPTION": "Access to interplanetary quantum internet nodes"
+      },
+      "ELECTRICITY_BILL": {
+        "TITLE": "Electricity Bill Payment",
+        "DESCRIPTION": "Service for paying monthly electricity bills"
+      }
+    },
+
+  "HERO": {
+    "TITLE": "Smart Financial Services",
+    "DESCRIPTION": "One platform to pay bills, transfer money, and manage your finances — faster, safer, smarter."
+  },
+  "TRUSTED_BY": {
+    "TITLE": "Trusted by Industry Leaders"
+  },
+  "FEATURES": {
+    "TITLE": "What Makes Us Different?"
+  },
+  "CTA": {
+    "TITLE": "Start Today — It’s Free",
+    "DESCRIPTION": "Create your account in less than a minute and take control of your financial future.",
+    "BUTTON_TEXT": "Create Account"
+  },
+
+  "REGISTER": {
+  "TITLE": "User Registration",
+  "FULL_NAME": "Full Name",
+  "FULL_NAME_REQUIRED": "Full name is required.",
+  "EMAIL": "Email",
+  "EMAIL_REQUIRED": "Email is required.",
+  "EMAIL_INVALID": "Enter a valid email address.",
+  "PASSWORD": "Password",
+  "PASSWORD_REQUIRED": "Password is required.",
+  "PASSWORD_MIN": "At least 6 characters.",
+  "PHONE": "Phone",
+  "PHONE_CODE_SELECT": "Select code",
+  "PHONE_COUNTRY_REQUIRED": "Please select a country code.",
+  "PHONE_NUMBER_REQUIRED": "Phone is required.",
+  "PHONE_DIGITS_ONLY": "Only digits allowed.",
+  "PHONE_TOO_SHORT": "Too short.",
+  "PHONE_TOO_LONG": "Too long.",
+  "ID_TYPE": "ID Type",
+  "ID_TYPE_REQUIRED": "Please select an ID type.",
+  "NATIONAL_ID": "National ID",
+  "PASSPORT": "Passport",
+  "ID_NUMBER": "ID Number",
+  "ID_NUMBER_REQUIRED": "Required.",
+  "ID_NUMBER_INVALID": "Only letters or digits allowed.",
+  "ID_NUMBER_LENGTH": "Must be 10 characters.",
+  "REGISTER_BUTTON": "Register",
+  "OTP_TITLE": "OTP Verification",
+  "OTP_INSTRUCTION": "Enter the 4-digit code sent to your email:",
+  "OTP_REQUIRED": "OTP required.",
+  "OTP_INVALID": "Must be 4 digits.",
+  "VERIFY_BUTTON": "Verify"
+  }
+
+
+
+  }
+
+  

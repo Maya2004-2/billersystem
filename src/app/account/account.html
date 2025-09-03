@@ -1,0 +1,120 @@
+<div *ngIf="showAnimation" class="splash-screen" >
+  <div class="wrapper-grid" dir="ltr">
+
+ 
+  <div class="cube">
+    <div class="face face-front">B</div>
+    <div class="face face-back"></div>
+    <div class="face face-right"></div>
+    <div class="face face-left"></div>
+    <div class="face face-top"></div>
+    <div class="face face-bottom"></div>
+  </div>
+
+  <div class="cube">
+    <div class="face face-front">I</div>
+    <div class="face face-back"></div>
+    <div class="face face-right"></div>
+    <div class="face face-left"></div>
+    <div class="face face-top"></div>
+    <div class="face face-bottom"></div>
+  </div>
+
+  <div class="cube">
+    <div class="face face-front">L</div>
+    <div class="face face-back"></div>
+    <div class="face face-right"></div>
+    <div class="face face-left"></div>
+    <div class="face face-top"></div>
+    <div class="face face-bottom"></div>
+  </div>
+
+  <div class="cube">
+    <div class="face face-front">L</div>
+    <div class="face face-back"></div>
+    <div class="face face-right"></div>
+    <div class="face face-left"></div>
+    <div class="face face-top"></div>
+    <div class="face face-bottom"></div>
+  </div>
+
+  <div class="cube">
+    <div class="face face-front">P</div>
+    <div class="face face-back"></div>
+    <div class="face face-right"></div>
+    <div class="face face-left"></div>
+    <div class="face face-top"></div>
+    <div class="face face-bottom"></div>
+  </div>
+
+  <div class="cube">
+    <div class="face face-front">A</div>
+    <div class="face face-back"></div>
+    <div class="face face-right"></div>
+    <div class="face face-left"></div>
+    <div class="face face-top"></div>
+    <div class="face face-bottom"></div>
+  </div>
+
+  <div class="cube">
+    <div class="face face-front">Y</div>
+    <div class="face face-back"></div>
+    <div class="face face-right"></div>
+    <div class="face face-left"></div>
+    <div class="face face-top"></div>
+    <div class="face face-bottom"></div>
+  </div>
+</div>
+</div>
+
+
+ <!-- Sidebar -->
+  <aside class="sidebar" [class.open]="sidebarOpen">
+    <div class="sidebar-header">
+      <h2 class="logo">{{ 'ACCOUNT.BRAND' | translate }}</h2>
+      <p class="user-greeting">{{ 'ACCOUNT.WELCOME' | translate }}, <strong>{{ userName }}</strong></p>
+    </div>
+
+    <nav class="sidebar-menu">
+      <a routerLink="/bills" routerLinkActive="active">
+        <i class="icon fas fa-file-invoice"></i> {{ 'ACCOUNT.MANAGE_BILLS' | translate }}
+      </a>
+      <a routerLink="/payments" routerLinkActive="active">
+        <i class="icon fas fa-credit-card"></i> {{ 'ACCOUNT.PAYMENTS' | translate }}
+      </a>
+      <a routerLink="/settings" routerLinkActive="active">
+        <i class="icon fas fa-cog"></i> {{ 'ACCOUNT.SETTINGS' | translate }}
+      </a>
+      <a (click)="logout()">
+        <i class="icon fas fa-sign-out-alt"></i> {{ 'ACCOUNT.LOGOUT' | translate }}
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Content Area -->
+  <main class="content-area">
+    <header class="top-bar">
+      <button class="toggle-btn" (click)="toggleSidebar()">
+        <i class="fas fa-bars"></i>
+      </button>
+    </header>
+
+    <section class="content">
+      <h1>{{ 'ACCOUNT.HELLO' | translate }}, {{ userName }}!</h1>
+      <p class="subtitle">{{ 'ACCOUNT.DASHBOARD_SUBTITLE' | translate }}</p>
+
+      <div class="dashboard-links">
+        <a routerLink="/bill" class="btn primary">
+          <i class="fas fa-eye"></i> {{ 'ACCOUNT.VIEW_PAY_BILLS' | translate }}
+        </a>
+        <a routerLink="/paymentsList" class="btn secondary">
+          <i class="fas fa-history"></i> {{ 'ACCOUNT.PAYMENT_HISTORY' | translate }}
+        </a>
+        <a routerLink="/settings" class="btn secondary">
+          <i class="fas fa-user-cog"></i> {{ 'ACCOUNT.ACCOUNT_SETTINGS' | translate }}
+        </a>
+      </div>
+    </section>
+  </main>
+
+

@@ -1,0 +1,89 @@
+<div class="page-container">
+  <h2 class="page-title">{{ 'BILLS.TITLE' | translate }}</h2>
+
+  <!-- رسالة لما ما يكون فيه فواتير -->
+  <div *ngIf="bills.length === 0" class="empty-msg">
+    <i class="fas fa-file-invoice-dollar empty-icon"></i>
+    <p>{{ 'BILLS.NO_BILLS' | translate }}</p>
+  </div>
+
+  <!-- حقل البحث -->
+  <div class="search-bar">
+    <input
+      type="text"
+      [placeholder]="'BILLS.SEARCH_PLACEHOLDER' | translate"
+      [(ngModel)]="searchRef"
+      (keyup.enter)="searchBill()"
+    />
+    <button (click)="searchBill()">{{ 'BILLS.SEARCH_BUTTON' | translate }}</button>
+  </div>
+
+  <!-- عرض نتيجة البحث فقط -->
+  <div *ngIf="searchedBill" class="searched-bill">
+    <h3>{{ 'BILLS.SEARCH_RESULT' | translate }}</h3>
+    <p><strong>{{ 'BILLS.REF' | translate }}:</strong> {{ searchedBill.accountReference }}</p>
+    <p><strong>{{ 'BILLS.BILLER' | translate }}:</strong> {{ searchedBill.billerName }}</p>
+    <p><strong>{{ 'BILLS.SERVICE' | translate }}:</strong> {{ searchedBill.serviceName }}</p>
+    <p><strong>{{ 'BILLS.AMOUNT' | translate }}:</strong> {{ searchedBill.amount | currency:'USD' }}</p>
+    <p><strong>{{ 'BILLS.STATUS' | translate }}:</strong> {{ ('BILLS.STATUS_VALUES.' + searchedBill.status.toUpperCase()) | translate }}</p>
+    <p><strong>{{ 'BILLS.DUE_DATE' | translate }}:</strong> {{ searchedBill.dueDate | date:'mediumDate' }}</p>
+
+    <button *ngIf="searchedBill.status === 'unpaid'" (click)="payBill(searchedBill.accountReference)" class="pay-btn">
+      <i class="fas fa-credit-card"></i> {{ 'BILLS.PAY_NOW' | translate }}
+    </button>
+
+    <button (click)="clearSearch()" class="clear-search-btn">{{ 'BILLS.CLEAR_SEARCH' | translate }}</button>
+  </div>
+
+  <!-- قائمة الفواتير العادية تظهر فقط إذا ما في بحث -->
+  <div *ngIf="bills.length > 0 && !searchedBill" class="bill-list">
+    <div *ngFor="let bill of bills" class="bill-card">
+      <div class="bill-header">
+        <div class="header-left">
+          <p class="bill-ref">{{ 'BILLS.REF' | translate }}: {{ bill.accountReference }}</p>
+          <span
+            class="status-tag"
+            [ngClass]="{
+              unpaid: bill.status === 'unpaid',
+              paid: bill.status === 'paid',
+              overdue: bill.status === 'overdue'
+            }"
+          >
+            {{ ('BILLS.STATUS_VALUES.' + bill.status.toUpperCase()) | translate }}
+          </span>
+        </div>
+        <p class="bill-date">{{ bill.dueDate | date:'mediumDate' }}</p>
+      </div>
+
+      <div class="bill-info">
+        <div class="line">
+          <i class="fas fa-building icon"></i>
+          <div>
+            <label>{{ 'BILLS.BILLER' | translate }}</label>
+            <p>{{ bill.billerName }}</p>
+          </div>
+        </div>
+
+        <div class="line">
+          <i class="fas fa-cogs icon"></i>
+          <div>
+            <label>{{ 'BILLS.SERVICE' | translate }}</label>
+            <p>{{ bill.serviceName }}</p>
+          </div>
+        </div>
+
+        <div class="line highlight-amount">
+          <i class="fas fa-dollar-sign icon large-icon"></i>
+          <div>
+            <label>{{ 'BILLS.TOTAL_AMOUNT' | translate }}</label>
+            <p class="amount">{{ bill.amount | currency:'USD':'symbol':'1.2-2' }}</p>
+          </div>
+        </div>
+      </div>
+
+      <button *ngIf="bill.status === 'unpaid'" (click)="payBill(bill.accountReference)" class="pay-btn">
+        <i class="fas fa-credit-card"></i> {{ 'BILLS.PAY_NOW' | translate }}
+      </button>
+    </div>
+  </div>
+</div>

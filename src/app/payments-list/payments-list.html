@@ -1,0 +1,26 @@
+<ul *ngIf="payments.length > 0; else noPayments">
+<table *ngIf="payments.length > 0">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Payment Method</th>
+      <th>Card Last 4</th>
+      <th>Paid At</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let payment of payments; let i = index">
+      <td data-label="#">{{ i + 1 }}</td>
+      <td data-label="Payment Method">{{ payment.paymentMethod }}</td>
+      <td data-label="Card Last 4">{{ payment.cardLastDigits }}</td>
+      <td data-label="Paid At">{{ payment.paid_at | date: 'medium' }}</td>
+      <td data-label="Status" [ngClass]="payment.status">{{ payment.status }}</td>
+    </tr>
+  </tbody>
+</table>
+
+</ul>
+<ng-template #noPayments>
+  <p>No payments found.</p>
+</ng-template>
